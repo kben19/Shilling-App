@@ -26,7 +26,7 @@
 <body>
 <main>
   <h1>Privacy policy for Shilling</h1>
-  <p class="muted">Effective date: 31 December 2026</p>
+  <p class="muted">Effective date: 2 January 2027</p>
 
   <p>Shilling is a money manager for Android (<code>io.github.kben19.shilling</code>), made by Scarlet Sister. It writes
     down your income and expenses, by itself from the notifications of the apps you choose, or typed by hand.</p>
@@ -34,7 +34,7 @@
   <div class="card">
     <strong>In short</strong>
     <ul>
-      <li>Your data stays on your phone, unless you save a file somewhere else or turn on auto backup. We never receive it.</li>
+      <li>Your data stays on your phone, unless you save a file somewhere else, share something or turn on auto backup. We never receive it.</li>
       <li>Shilling has no internet permission, so it cannot send data over the internet itself.</li>
       <li>There is no account, no advertising and no tracking.</li>
       <li>Shilling saves notification text only from apps you choose.</li>
@@ -56,12 +56,21 @@
   <p>Notification access is optional. Without it, you can still type your transactions by hand.</p>
   <p><strong>Installed apps.</strong> Shilling reads the names of the apps on your phone, so that you can choose from a list.
     It saves only the ones you choose.</p>
+  <p><strong>Photos of bills.</strong> If you split a bill from a photo, Shilling reads the one photo that you take with your
+    camera app or pick. It reads it on your phone, to find the items and prices, and deletes its own copy. Shilling has no
+    access to your other photos. Your camera app may keep a copy of its own.</p>
+  <p><strong>Names of other people.</strong> To split a bill or note money lent or borrowed, you type a name. Shilling does not
+    read your contacts. A nickname is enough.</p>
 
   <h2>What Shilling saves on your phone</h2>
   <div class="scroll"><table>
     <tr><th>What</th><th>How long</th></tr>
     <tr><td>Transactions: amount, currency, date and time, name of the shop or person, category, account and note</td><td>Until you delete them</td></tr>
     <tr><td>Accounts, balances, categories, goals and exchange rates that you enter</td><td>Until you delete them. Those you archive stay saved</td></tr>
+    <tr><td>Split bills and money owed: the names you type, what was on the bill, what each person owes and what was paid</td><td>Until you
+      delete them. A person can be deleted when nothing is open and they are on no bill</td></tr>
+    <tr><td>How people can pay you, if you type it for shared bills</td><td>Until you remove it</td></tr>
+    <tr><td>Limits, due dates and reminders of cards and PayLater accounts that you enter</td><td>Until you remove them</td></tr>
     <tr><td>The apps and rules you set up</td><td>Rules until you delete them. An app you remove is no longer read, but its settings stay saved until you delete all data</td></tr>
     <tr><td>The original text of notifications from the apps you choose</td><td>30 days, or 7 or 90 if you change it. Older texts are removed the next time Shilling opens or reconnects to notifications</td></tr>
     <tr><td>If you turn on auto backup: the place you chose, and a key made from your backup password. The key is encrypted, and
@@ -70,18 +79,24 @@
   </table></div>
 
   <h2>Sharing</h2>
-  <p>We do not collect, sell or share your data, because it never reaches us. Data leaves Shilling only when you save a file
-    yourself, or when auto backup, if you turn it on, saves one for you:</p>
+  <p>We do not collect, sell or share your data, because it never reaches us. Data leaves Shilling only when you save or share
+    something yourself, or when auto backup, if you turn it on, saves a file for you:</p>
   <ul>
     <li><strong>Backup:</strong> holds all your data, including original texts that are still kept. It is encrypted with your password.</li>
     <li><strong>Auto backup:</strong> off unless you turn it on. It saves the same kind of encrypted backup by itself, every day, week or
       month, to the one place you chose, also while Shilling is closed. Each backup replaces the one before. You can turn it off at any time.</li>
-    <li><strong>CSV file:</strong> holds your transactions and is not encrypted. Anyone who gets it can read it.</li>
+    <li><strong>CSV file:</strong> holds your transactions, with the names of people you lent to or borrowed from, and is not encrypted. Anyone who gets it can read it.</li>
     <li><strong>Rules file:</strong> holds notification formats only, without transactions, accounts or original texts. You see its
       contents before you save it.</li>
+    <li><strong>Split bill, as a picture or text:</strong> holds the place, the day, who paid, the names and what each person pays. If you
+      leave them on, also the items and how to pay you. You see the picture before you share it, and can make one for a
+      single person. It is not encrypted. It never holds a balance or another transaction. An account number is on it only if
+      you typed one under "How to pay you".</li>
+    <li><strong>What is open with one person, as a picture or text:</strong> holds what that person owes you, what you owe them and, if you typed it, how to pay you.</li>
   </ul>
-  <p>You decide where these files go. If you choose a cloud folder, such as Google Drive, Shilling hands the file to that
-    service's app on your phone, and that app uploads it. The service may keep older versions. If you save a file there or send it to someone, the privacy policy of that
+  <p>You decide where these files, pictures and texts go. Shilling deletes its own copy of a shared picture when it is next
+    started. If you choose a cloud folder, such as Google Drive, Shilling hands the file to that
+    service's app on your phone, and that app uploads it. The service may keep older versions. If you save something there or send it to someone, the privacy policy of that
     service applies.</p>
 
   <h2>Security</h2>
